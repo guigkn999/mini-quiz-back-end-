@@ -1,0 +1,38 @@
+body {
+  background-image: url('img/fundo.gif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  color: #000000;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  height: 100vh;
+}
+
+
+main {
+    background: #945cee;
+    padding: 20px;
+    margin: auto;
+    width: 60%;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px #aaa;
+}
+
+a, button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    text-decoration: none;
+    background: #007BFF;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+a:hover, button:hover {
+    background: #0056b3;
+}
